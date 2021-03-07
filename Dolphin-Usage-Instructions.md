@@ -20,7 +20,7 @@ First, find your Dolphin config files folder (usually `\Documents\Dolphin Emulat
 
 ### Wii Remote Configs
 
-In your `\Profiles\GCPad\` folder, create a new file called `DorsalVR - Wiimote (Gyro Pointer).ini`, paste the following into it, and save it:
+In your `\Profiles\Wiimote\` folder, create a new file called `DorsalVR - Wiimote (Gyro Pointer).ini`, paste the following into it, and save it:
 
 ```text
 [Profile]
