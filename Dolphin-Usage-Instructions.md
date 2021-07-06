@@ -17,6 +17,8 @@ dolphin:
 
 You need to change `exePath` to point to the actual Dolphin EXE, and `configDir` to point to Dolphin's  `/Config/` folder - that's the folder that contains `Dolphin.ini`, `Hotkeys.ini`, `Qt.ini`, etc. 
 
+**It's worth upgrading to [Dolphin development version 5.0-14382](https://dolphin-emu.org/download/dev/8ca6ffd908aa95ffb5c7665083463c4ea1139b0d/) or higher**, as it offers some substantial improvements to controller input that DorsalVR benefits from. (Thanks Filoppi!)
+
 For example, on my computer, this file looks like:
 
 ```
