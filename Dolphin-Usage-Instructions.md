@@ -38,14 +38,14 @@ Update `default.yaml` like so:
 %YAML 1.1
 ---
 imports:
-- examples/GamecubeExample.yaml
+- examples/GameCubeExample.yaml
 dolphin:
   exePath: <path to Dolphin.exe>
   configDir: <path to Dolphin's Config directory>
 ...
 ```
 
-This tells DorsalVR to load the `GamecubeExample.yaml` config file from the `\examples\` folder - take a look, if you like; you'll see that it, in turn, tells DorsalVR to load various other config files, which you can also dig into.
+This tells DorsalVR to load the `GameCubeExample.yaml` config file from the `\examples\` folder - take a look, if you like; you'll see that it, in turn, tells DorsalVR to load various other config files, which you can also dig into.
 
 (Alternatively, you can import `examples/WiiExample.yaml`; this will create a widescreen TV rather than a 4:3 TV, and also map the VR controllers to a Wii Remote and Nunchuk, rather than a GameCube Controller.)
 
